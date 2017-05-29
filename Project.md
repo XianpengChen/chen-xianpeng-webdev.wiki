@@ -1,4 +1,4 @@
-I love playing video games especially League of Legends. So I plan to create a website where people can check one player's game data by search his ID. It's official API is available on [RIOT Developer](https://developer.riotgames.com/). From this API, you can basically get a bunch of information about a player such his ranks statistics, Masteries and Runes.
+I love playing video games especially League of Legends. So I plan to create a website where people can check one player's game data by search his ID. It's official API is available on [RIOT Developer](https://developer.riotgames.com/). From this API, you can basically get a bunch of information about a player such his ranks statistics, [Masteries](http://gameinfo.na.leagueoflegends.com/en/game-info/summoners/masteries/) and [Runes](http://gameinfo.na.leagueoflegends.com/en/game-info/summoners/runes/)
 
   3 potential domain objects: Matches, Masteries and Runes (possibly champions and items).
 
@@ -11,3 +11,4 @@ I love playing video games especially League of Legends. So I plan to create a w
   For each human user, at least 2 relations with domain objects: A. move a domain object into your collection. B. the creator of a domain object.
 
   For each domain object, at least 2 relation with other domain objects: well, after a player chooser a champion, he will build a Masteries set and Runes set according that champion's specialty, to maximize its in-game potentials. 
+
