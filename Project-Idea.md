@@ -1,1 +1,0 @@
-I love playing video games especially League of Legends. So I plan to create a website where people can check one player's game data by search his ID. It's official API is available on [RIOT Developer](https://developer.riotgames.com/). From this API, you can basically get a bunch of information about a player such his wins, losses, tier, level.
